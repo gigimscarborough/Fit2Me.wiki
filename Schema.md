@@ -41,9 +41,9 @@ Mongo DB Database Schema
 
 |reviews  | data type  |  details |
 |---|---|---|
-|`id`|integer|not null, primary key|
-|`trainer_id`|integer|not null, indexed, foreign key|
-|`user_id`|integer|not null, indexed, foreign key|
+|`id`|objectid|not null, primary key|
+|`trainer_id`|objectid|not null, indexed, foreign key|
+|`user_id`|objectid|not null, indexed, foreign key|
 |`body`|text|not null|
 |`workout_date`|string|not null |
 |`rating`|integer|not null|
