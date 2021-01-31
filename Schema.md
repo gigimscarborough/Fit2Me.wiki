@@ -30,9 +30,9 @@ Mongo DB Database Schema
 
 |workouts  | data type  |  details |
 |---|---|---|
-|`id`|integer|not null, primary key   |
-|`trainer_id`|integer|not null, indexed foreign key|
-|`user_id`|integer|not null, indexed, foreign key|
+|`id`|objectid|not null, primary key   |
+|`trainer_id`|objectid|not null, indexed foreign key|
+|`user_id`|objectid|not null, indexed, foreign key|
 |`date`|string |not null|
 |`time`|string |not null|
 |`location`|string|not null|
