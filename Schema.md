@@ -18,6 +18,7 @@ Mongo DB Database Schema
 |`has_location`   |boolean   |not null   |
 |`can_travel`   |boolean   |not null   |
 |`daily_availability`| string |not null|
+|`experience-level`| string |not null|
 |`specialities`| array |not null - minimum of 3|
 
 |location   | data type  |  details |
