@@ -24,7 +24,7 @@ Mongo DB Database Schema
 |---|---|---|
 |`id`|objectid|not null, primary key   |
 |`owner_id(either user or trainer)` |objectid   |not null   |
-|`address` |string   |not null   |
+|`address` |object   |not null   |
 |`equipment` |array   |not null   |
 
 
